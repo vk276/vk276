@@ -11,10 +11,10 @@
 <a href="https://wa.me/917281041275">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
-<a href="#">
+<a href="https://vivek-portfolio-dun-nine.vercel.app/#projects">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://vivek-portfolio-dun-nine.vercel.app/#projects">
+<a href="https://">
   <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
