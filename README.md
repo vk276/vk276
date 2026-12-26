@@ -55,7 +55,7 @@ GIS-based urban navigation and civic-engagement platform covering all 28 states 
 A configurable exam engine supporting MCQ, subjective, quiz, assignment, and practical formats with rule-based credit and score generation. Owned the frontend and AI prompt integration; backend built with Django/Spring Boot + MySQL in an Agile workflow.
 `HTML5` `CSS3` `Bootstrap` `Python (Django)` `Java (Spring Boot)` `MySQL`
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://credgen-automated-credit-genration-safe-examinat-production.up.railway.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://credgen.dpdns.org/)
 
 **✨ CreatorOS — AI Content Creator Assistant** *(Self-Initiated, In Progress)*
 An analytics-driven content planning tool with a content calendar, AI caption/hook generation, and a performance-insight engine, powered by Gemini/OpenAI API integration.
